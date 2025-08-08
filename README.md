@@ -1,5 +1,5 @@
 ---
-title: Text-to-Image Gradio Template
+title: Qwen Qwen Image
 emoji: 🖼
 colorFrom: purple
 colorTo: red
